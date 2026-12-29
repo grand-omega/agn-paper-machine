@@ -2,7 +2,7 @@
 name = "workspace-paper-writing"
 version = "0.1.0"
 description = "Research workspace — automated paper writing (current: quant trading, GEMM CPU optimization)"
-requires-python = ">=3.11"
+requires-python = ">=3.11.5"
 dependencies = [
     "paper-machine-orchestrator",
     "numba>=0.65.0",
